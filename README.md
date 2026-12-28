@@ -1,2 +1,2 @@
-# byes
-The bloody version of gnu yes
+# btrue
+The bloody version of gnu `true`
