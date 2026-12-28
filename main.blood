@@ -1,4 +1,4 @@
-namespace bytes
+namespace btrue
 
 pub fn main() u8 {
     0
