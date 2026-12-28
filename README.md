@@ -1,2 +1,2 @@
 # byes
-bloody gnu version of yes
+The bloody version of gnu yes
